@@ -1,0 +1,70 @@
+project:
+  name: AI-Based Cancer Screening and Treatment Coverage Analysis
+  domain: Healthcare Analytics
+  application: Cancer Programme Resource Allocation
+  model_type: Artificial Neural Network
+  task: Regression
+  clinical_validation: false
+dataset:
+  filename: patients_treated_for_cancer_under_cancer_control_programme_2007-08_2009.csv
+  original_records: 4
+  synthetic_records: 10000
+  synthetic_scenarios: 2500
+  total_reported_counts: 87238
+  categories:
+  - Cervical Screening
+  - PAP Smear
+  - Breast Cancer
+  - Oral Cavity
+  synthetic_training: true
+model:
+  input_features:
+  - Category_ID
+  - Historical_Count
+  - Historical_Share
+  - Demand_Multiplier
+  - Priority_Weight
+  - Capacity_Factor
+  - Total_Budget
+  - Scenario_Total_Score
+  target: Target_Allocation
+  hidden_layers:
+  - 128
+  - 64
+  - 32
+  - 16
+  activation: relu
+  output_activation: linear
+  optimizer: Adam
+  learning_rate: 0.001
+  loss: mean_squared_error
+  batch_size: 32
+  maximum_epochs: 150
+  completed_epochs: 29
+  random_seed: 42
+evaluation:
+  MAE: 25.591016638178495
+  MSE: 981.7197696914391
+  RMSE: 31.332407658707606
+  R2_Score: 0.9994577260917714
+  MAPE_Percentage: 5.998934177279194
+baseline_statistics:
+  total_reported_counts: 87238
+  mean_service_count: 21809.5
+  median_service_count: 21690.0
+  standard_deviation: 19005.39385718346
+  maximum_service_count: 39202
+  minimum_service_count: 4656
+  number_of_categories: 4
+output_files:
+  keras_model: model.h5
+  preprocessing_artifacts: model.pkl
+  model_architecture: model.json
+  configuration: model.yaml
+limitations:
+- Original dataset contains only four aggregate records.
+- Training scenarios are synthetic.
+- Reported counts may not represent unique patients.
+- No population denominators are available.
+- Model does not predict cancer diagnosis or patient risk.
+- Evaluation measures synthetic policy approximation only.

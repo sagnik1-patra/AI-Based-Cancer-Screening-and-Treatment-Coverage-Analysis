@@ -1,0 +1,5 @@
+Sl.No,Description,Numbers,Service_Percentage,Service_Rank,Normalized_Count,Relative_Service_Gap,Service_Category_ID
+1,Cervical Screening,39202,44.93683945069809,1,1.0,0,0
+2,PAP Smear,37292,42.74742658016002,2,0.9512779960206111,1910,1
+3,Breast Cancer,4656,5.337123730484422,4,0.11876945053823784,34546,2
+4,Oral Cavity,6088,6.978610238657466,3,0.15529819907147593,33114,3

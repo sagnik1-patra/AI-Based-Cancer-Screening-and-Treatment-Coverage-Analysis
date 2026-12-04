@@ -1,0 +1,86 @@
+project:
+  name: AI-Based Cancer Screening and Treatment Coverage Analysis
+  algorithm: Particle Swarm Optimization
+  model: PSO Optimized ANN
+  task: Regression
+  clinical_validation: false
+dataset:
+  filename: patients_treated_for_cancer_under_cancer_control_programme_2007-08_2009.csv
+  original_records: 4
+  synthetic_records: 10000
+  synthetic_scenarios: 2500
+  training_records: 6400
+  validation_records: 1600
+  testing_records: 2000
+  categories:
+  - Cervical Screening
+  - PAP Smear
+  - Breast Cancer
+  - Oral Cavity
+  synthetic_training: true
+pso_parameters:
+  number_of_particles: 8
+  number_of_iterations: 10
+  dimensions: 5
+  maximum_inertia_weight: 0.9
+  minimum_inertia_weight: 0.4
+  cognitive_coefficient: 1.5
+  social_coefficient: 1.5
+  maximum_velocity: 0.2
+  search_epochs: 20
+  fitness_function: Validation RMSE
+  best_validation_rmse: 12.121605507386823
+  fitness_evaluations: 88
+best_hyperparameters:
+  neurons_1: 216
+  neurons_2: 32
+  neurons_3: 48
+  learning_rate: 0.001601713770396411
+  dropout_rate: 0.005912332930638252
+training:
+  maximum_epochs: 150
+  completed_epochs: 32
+  batch_size: 64
+  optimizer: Adam
+  random_seed: 42
+  features:
+  - Category_ID
+  - Historical_Count
+  - Historical_Share
+  - Demand_Multiplier
+  - Priority_Weight
+  - Capacity_Factor
+  - Total_Budget
+  - Scenario_Total_Score
+  target: Target_Allocation
+evaluation:
+  R2_Score: 0.9998942400271537
+  MAE: 9.475507203006927
+  MSE: 191.4653362624095
+  RMSE: 13.837099994666856
+  MAPE_Percentage: 1.8584282074417806
+baseline_evaluation:
+  R2_Score: 0.9994577260532049
+  MAE: 25.59102054181044
+  MSE: 981.7198395111789
+  RMSE: 31.332408772885287
+  MAPE_Percentage: 5.998934188360993
+ais_evaluation:
+  R2_Score: 0.9998974916131036
+  MAE: 10.074848933571893
+  MSE: 185.57874249222525
+  RMSE: 13.62272889300177
+  MAPE_Percentage: 2.0462226384773197
+rmse_improvement_percentage: 55.83773946342316
+output_files:
+  h5: pso_model.h5
+  pkl: pso_model.pkl
+  yaml: pso_model.yaml
+  json: pso_model.json
+limitations:
+- Original dataset contains aggregate observations.
+- Training and evaluation use synthetic scenarios.
+- No individual patient records are available.
+- No population denominators are available.
+- Reported counts may include overlapping services.
+- Model is not clinically validated.

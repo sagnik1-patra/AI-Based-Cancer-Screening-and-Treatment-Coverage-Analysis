@@ -1,0 +1,109 @@
+{
+    "project_name": "AI-Based Cancer Screening and Treatment Coverage Analysis",
+    "optimization_algorithm": "AIS - CLONALG",
+    "original_records": 4,
+    "synthetic_records": 10000,
+    "training_records": 6400,
+    "validation_records": 1600,
+    "testing_records": 2000,
+    "total_reported_service_counts": 87238,
+    "best_hyperparameters": {
+        "neurons_1": 224,
+        "neurons_2": 64,
+        "neurons_3": 56,
+        "learning_rate": 0.00315968305086621,
+        "dropout_rate": 0.035760976363651595
+    },
+    "best_antibody": [
+        0.8622148748984706,
+        0.4531742812664721,
+        0.8375555240072599,
+        0.749821760270682,
+        0.11920325454550532
+    ],
+    "best_validation_rmse": 12.548873910738516,
+    "fitness_evaluations": 76,
+    "ais_metrics": {
+        "R2_Score": 0.9998974916131036,
+        "MAE": 10.074848933571893,
+        "MSE": 185.57874249222525,
+        "RMSE": 13.62272889300177,
+        "MAPE_Percentage": 2.0462226384773197
+    },
+    "baseline_metrics": {
+        "R2_Score": 0.9994577260532049,
+        "MAE": 25.59102054181044,
+        "MSE": 981.7198395111789,
+        "RMSE": 31.332408772885287,
+        "MAPE_Percentage": 5.998934188360993
+    },
+    "rmse_improvement_percentage": 56.521922742209576,
+    "model_comparison": [
+        {
+            "Model": "Mathematical Reference",
+            "R2_Score": 1.0,
+            "MAE": 9.521272659185343e-14,
+            "MSE": 4.8246278579435674e-26,
+            "RMSE": 2.1965035529093887e-13,
+            "MAPE_Percentage": 7.186924428072992e-15,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "AIS Optimized ANN",
+            "R2_Score": 0.9998974916131036,
+            "MAE": 10.074848933571893,
+            "MSE": 185.57874249222525,
+            "RMSE": 13.62272889300177,
+            "MAPE_Percentage": 2.0462226384773197,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Baseline ANN",
+            "R2_Score": 0.9994577260532049,
+            "MAE": 25.59102054181044,
+            "MSE": 981.7198395111789,
+            "RMSE": 31.332408772885287,
+            "MAPE_Percentage": 5.998934188360993,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.9930754960558557,
+            "MAE": 69.71591680726137,
+            "MSE": 12535.957039642346,
+            "RMSE": 111.96408816956598,
+            "MAPE_Percentage": 6.474051864619912,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": 0.9843841529969855,
+            "MAE": 108.85399582851909,
+            "MSE": 28270.55753689904,
+            "RMSE": 168.13850700211134,
+            "MAPE_Percentage": 11.452010923830578,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 0.9123785449857065,
+            "MAE": 289.05367754083034,
+            "MSE": 158627.7955316935,
+            "RMSE": 398.28105093224497,
+            "MAPE_Percentage": 47.080882160337026,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        }
+    ],
+    "execution_time_seconds": 950.1178238391876,
+    "clinical_validation": false,
+    "evaluation_type": "Synthetic policy approximation",
+    "limitations": [
+        "Only four original aggregate observations.",
+        "Training and testing use simulated scenarios.",
+        "No individual patient records.",
+        "No population denominators.",
+        "AIS does not guarantee better test performance.",
+        "Mathematical reference defines the simulated targets.",
+        "Not a clinically validated prediction model."
+    ]
+}

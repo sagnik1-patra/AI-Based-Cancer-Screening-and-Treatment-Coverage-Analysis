@@ -1,0 +1,73 @@
+{
+    "project_name": "AI-Based Cancer Screening and Treatment Coverage Analysis",
+    "original_records": 4,
+    "synthetic_records": 10000,
+    "training_records": 6400,
+    "validation_records": 1600,
+    "testing_records": 2000,
+    "total_reported_service_counts": 87238,
+    "ann_metrics": {
+        "R2_Score": 0.9994577260917714,
+        "MAE": 25.591016638178495,
+        "MSE": 981.7197696914391,
+        "RMSE": 31.332407658707606,
+        "MAPE_Percentage": 5.998934177279194
+    },
+    "model_comparison": [
+        {
+            "Model": "Mathematical Baseline",
+            "R2_Score": 1.0,
+            "MAE": 1.2369127944111825e-13,
+            "MSE": 6.930878901818978e-26,
+            "RMSE": 2.632656244521677e-13,
+            "MAPE_Percentage": 9.211809045799518e-15,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Artificial Neural Network",
+            "R2_Score": 0.9994577260917714,
+            "MAE": 25.591016638178495,
+            "MSE": 981.7197696914391,
+            "RMSE": 31.332407658707606,
+            "MAPE_Percentage": 5.998934177279194,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.9930754960558557,
+            "MAE": 69.71591680726137,
+            "MSE": 12535.957039642351,
+            "RMSE": 111.96408816956601,
+            "MAPE_Percentage": 6.474051864619914,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": 0.9843841529969855,
+            "MAE": 108.85399582851907,
+            "MSE": 28270.55753689904,
+            "RMSE": 168.13850700211134,
+            "MAPE_Percentage": 11.452010923830578,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 0.9123787315181149,
+            "MAE": 289.0534245041668,
+            "MSE": 158627.45783786327,
+            "RMSE": 398.2806269929072,
+            "MAPE_Percentage": 47.080865553556826,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        }
+    ],
+    "clinical_validation": false,
+    "evaluation_type": "Synthetic policy approximation",
+    "limitations": [
+        "Only four original aggregate observations.",
+        "Training and testing use simulated scenarios.",
+        "No individual patient records.",
+        "No population denominators.",
+        "No clinical cancer prediction capability.",
+        "Mathematical baseline defines the simulated targets."
+    ]
+}

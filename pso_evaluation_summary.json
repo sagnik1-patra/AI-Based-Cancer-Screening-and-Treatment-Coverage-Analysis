@@ -1,0 +1,126 @@
+{
+    "project_name": "AI-Based Cancer Screening and Treatment Coverage Analysis",
+    "optimization_algorithm": "Particle Swarm Optimization",
+    "original_records": 4,
+    "synthetic_records": 10000,
+    "training_records": 6400,
+    "validation_records": 1600,
+    "testing_records": 2000,
+    "total_reported_service_counts": 87238,
+    "best_hyperparameters": {
+        "neurons_1": 216,
+        "neurons_2": 32,
+        "neurons_3": 48,
+        "learning_rate": 0.001601713770396411,
+        "dropout_rate": 0.005912332930638252
+    },
+    "best_particle": [
+        0.8313740328866542,
+        0.14121777565718538,
+        0.7239166466798906,
+        0.602292454674428,
+        0.01970777643546084
+    ],
+    "best_validation_rmse": 12.121605507386823,
+    "fitness_evaluations": 88,
+    "pso_metrics": {
+        "R2_Score": 0.9998942400271537,
+        "MAE": 9.475507203006927,
+        "MSE": 191.4653362624095,
+        "RMSE": 13.837099994666856,
+        "MAPE_Percentage": 1.8584282074417806
+    },
+    "baseline_metrics": {
+        "R2_Score": 0.9994577260532049,
+        "MAE": 25.59102054181044,
+        "MSE": 981.7198395111789,
+        "RMSE": 31.332408772885287,
+        "MAPE_Percentage": 5.998934188360993
+    },
+    "ais_metrics": {
+        "R2_Score": 0.9998974916131036,
+        "MAE": 10.074848933571893,
+        "MSE": 185.57874249222525,
+        "RMSE": 13.62272889300177,
+        "MAPE_Percentage": 2.0462226384773197
+    },
+    "rmse_improvement_percentage": 55.83773946342316,
+    "model_comparison": [
+        {
+            "Model": "Mathematical Reference",
+            "R2_Score": 1.0,
+            "MAE": 9.521272659185343e-14,
+            "MSE": 4.8246278579435674e-26,
+            "RMSE": 2.1965035529093887e-13,
+            "MAPE_Percentage": 7.186924428072992e-15,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "AIS Optimized ANN",
+            "R2_Score": 0.9998974916131036,
+            "MAE": 10.074848933571893,
+            "MSE": 185.57874249222525,
+            "RMSE": 13.62272889300177,
+            "MAPE_Percentage": 2.0462226384773197,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "PSO Optimized ANN",
+            "R2_Score": 0.9998942400271537,
+            "MAE": 9.475507203006927,
+            "MSE": 191.4653362624095,
+            "RMSE": 13.837099994666856,
+            "MAPE_Percentage": 1.8584282074417806,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Baseline ANN",
+            "R2_Score": 0.9994577260532049,
+            "MAE": 25.59102054181044,
+            "MSE": 981.7198395111789,
+            "RMSE": 31.332408772885287,
+            "MAPE_Percentage": 5.998934188360993,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.9930754960558557,
+            "MAE": 69.71591680726138,
+            "MSE": 12535.95703964235,
+            "RMSE": 111.964088169566,
+            "MAPE_Percentage": 6.474051864619914,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": 0.9843841529969855,
+            "MAE": 108.85399582851909,
+            "MSE": 28270.55753689904,
+            "RMSE": 168.13850700211134,
+            "MAPE_Percentage": 11.452010923830578,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        },
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 0.9123785449857065,
+            "MAE": 289.05367754083034,
+            "MSE": 158627.7955316935,
+            "RMSE": 398.28105093224497,
+            "MAPE_Percentage": 47.080882160337026,
+            "Evaluation_Data": "Synthetic allocation scenarios"
+        }
+    ],
+    "execution_time_seconds": 1159.4395139217377,
+    "clinical_validation": false,
+    "evaluation_type": "Synthetic policy approximation",
+    "limitations": [
+        "Original dataset contains aggregate observations.",
+        "Training and testing use simulated scenarios.",
+        "No individual patient records.",
+        "No population denominators.",
+        "PSO does not guarantee better test performance.",
+        "AIS and PSO may use different search budgets.",
+        "Mathematical reference defines the simulated targets.",
+        "Not a clinically validated prediction model."
+    ]
+}
